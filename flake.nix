@@ -1,7 +1,7 @@
 {
   description = "Nothing to see here";
   inputs = {
-    nix.url = "https://flakehub.com/f/NixOS/nix/=2.35.6";
+    nix.url = "https://flakehub.com/f/NixOS/nix/=2.36.0";
     nixpkgs.url = "https://flakehub.com/f/NixOS/nixpkgs/*";
   };
 
