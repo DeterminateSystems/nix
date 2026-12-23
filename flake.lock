@@ -71,29 +71,29 @@
         "nixpkgs-regression": "nixpkgs-regression"
       },
       "locked": {
-        "lastModified": 1795040766,
-        "narHash": "sha256-dAZ9r19Uly7v21BFV4oZvHo3cLCXIRlkDCzVhQJ+M+A=",
-        "rev": "88907193c54fcd5184cf59d14b693188e2875168",
-        "revCount": 24952,
+        "lastModified": 1797188363,
+        "narHash": "sha256-CjvipPJ0aDtROtG9A9M/hKnP13+ZJCgei31KsIwUMN4=",
+        "rev": "0b61cd2e80319adff5ff233b1dd0149424b5440c",
+        "revCount": 24989,
         "type": "tarball",
-        "url": "https://api.flakehub.com/f/pinned/NixOS/nix/2.36.0/01a1f594-00ad-70e0-b775-5bfb9f2973db/source.tar.gz"
+        "url": "https://api.flakehub.com/f/pinned/NixOS/nix/2.36.1/01a27123-316e-7f51-b376-bacfabdd8f7b/source.tar.gz"
       },
       "original": {
         "type": "tarball",
-        "url": "https://flakehub.com/f/NixOS/nix/%3D2.36.0"
+        "url": "https://flakehub.com/f/NixOS/nix/%3D2.36.1"
       }
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1794537146,
-        "narHash": "sha256-bTKSclXJAmo9qdxPedTBHUGr8awPr4BrbOoOutJsYIc=",
-        "rev": "d5cc6833999746cffdfe0598f7bc801a57b887a9",
+        "lastModified": 1797089183,
+        "narHash": "sha256-xnDxh/L4PLj+cYEfC4Otfi7O0VabGMHUmFxlcRqAgJc=",
+        "rev": "ff8c1669a92f2e940794464130164ea73ed8c9a6",
         "type": "tarball",
-        "url": "https://releases.nixos.org/nixos/unstable/nixos-26.11pre1119549.d5cc68339997/nixexprs.tar.zst"
+        "url": "https://releases.nixos.org/nixos/26.11/nixos-26.11.2320.ff8c1669a92f/nixexprs.tar.zst"
       },
       "original": {
         "type": "tarball",
-        "url": "https://channels.nixos.org/nixos-unstable/nixexprs.tar.zst"
+        "url": "https://channels.nixos.org/nixos-26.11/nixexprs.tar.zst"
       }
     },
     "nixpkgs-23-11": {
@@ -130,12 +130,12 @@
     },
     "nixpkgs_2": {
       "locked": {
-        "lastModified": 1796098639,
-        "narHash": "sha256-1y2szwdr6vwZPJjJIPUh8pK+OFvCTaKpjpRpqIEb+dA=",
-        "rev": "8c5f4a7eea85fbc561588082cbc4da65305f3cda",
-        "revCount": 1019813,
+        "lastModified": 1797808816,
+        "narHash": "sha256-vJFigjmXHH8iHNqF5rExgZeRZktXNgyxaGLo+jFnY28=",
+        "rev": "1fbe61b5b2777efca71359c92e61e1a638760997",
+        "revCount": 1132759,
         "type": "tarball",
-        "url": "https://api.flakehub.com/f/pinned/NixOS/nixpkgs/0.2605.1019813%2Brev-8c5f4a7eea85fbc561588082cbc4da65305f3cda/01a237d7-9172-7c32-b78f-20f05e40f39b/source.tar.gz"
+        "url": "https://api.flakehub.com/f/pinned/NixOS/nixpkgs/0.2611.1132759%2Brev-1fbe61b5b2777efca71359c92e61e1a638760997/01a299ad-fcae-7883-bb21-bf9593a3fe4a/source.tar.gz"
       },
       "original": {
         "type": "tarball",
